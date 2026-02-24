@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <documentTitle>ZigWheels Automation Report</documentTitle>
+        <reportName>Regression Testing Results</reportName>
+        <encoding>utf-8</encoding>
+    </configuration>
+</extentreports>

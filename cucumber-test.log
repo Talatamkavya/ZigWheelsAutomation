@@ -1,0 +1,612 @@
+2026-02-19 10:33:05 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 10:33:05 [INFO] : Clicking on the Login Icon.
+2026-02-19 10:33:06 [INFO] : Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 10:33:06 [INFO] : Email submitted. Waiting for error message.
+2026-02-19 10:33:30 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 10:33:36 [INFO] : Browser closed.
+2026-02-19 10:33:46 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 10:33:46 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 10:33:52 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 10:33:55 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 10:33:55 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 10:33:55 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 10:33:55 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 10:33:56 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 10:34:01 [INFO] : Browser closed.
+2026-02-19 10:34:12 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 10:34:26 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 10:34:26 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 10:34:47 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 10:34:51 [INFO] : Starting to scroll and load car listings.
+2026-02-19 10:34:59 [INFO] : Data export to Excel completed.
+2026-02-19 10:34:59 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 10:35:05 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 10:35:12 [INFO] : Browser closed.
+2026-02-19 11:01:38 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:01:38 [INFO] : Clicking on the Login Icon.
+2026-02-19 11:01:39 [INFO] : Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 11:01:39 [INFO] : Email submitted. Waiting for error message.
+2026-02-19 11:02:03 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 11:02:09 [INFO] : Browser closed.
+2026-02-19 11:02:20 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:02:20 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:02:26 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:02:28 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:02:28 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:02:28 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:02:28 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:02:29 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:02:34 [INFO] : Browser closed.
+2026-02-19 11:02:42 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:02:56 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:02:56 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:03:17 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:03:20 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:03:28 [INFO] : Data export to Excel completed.
+2026-02-19 11:03:28 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:03:32 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:03:38 [INFO] : Browser closed.
+2026-02-19 11:06:02 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:06:02 [INFO] : Clicking on the Login Icon.
+2026-02-19 11:06:03 [INFO] : Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 11:06:19 [INFO] : Error occurred during Google Login: Expected condition failed: waiting for number of open windows to be 2 (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57853}, goog:processID: 24504, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57853/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 75299a11fcb44d41abe81a6ae028a8f4
+2026-02-19 11:06:19 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 11:06:25 [INFO] : Browser closed.
+2026-02-19 11:06:30 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:06:31 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:06:37 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:06:38 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:06:38 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:06:39 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:06:39 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:06:39 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:06:43 [INFO] : Browser closed.
+2026-02-19 11:06:51 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:07:05 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:07:05 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:07:27 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:07:29 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:07:37 [INFO] : Data export to Excel completed.
+2026-02-19 11:07:38 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:07:42 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:07:49 [INFO] : Browser closed.
+2026-02-19 11:12:28 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:12:50 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 11:12:57 [INFO] : Browser closed.
+2026-02-19 11:13:03 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:13:03 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:13:05 [INFO] : Browser closed.
+2026-02-19 11:13:11 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:13:11 [INFO] : Scenario FAILED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:13:14 [INFO] : Browser closed.
+2026-02-19 11:24:47 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:25:12 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:25:18 [INFO] : Browser closed.
+2026-02-19 11:25:22 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:25:22 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:25:33 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:25:36 [INFO] : Browser closed.
+2026-02-19 11:25:43 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:25:57 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:25:57 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:25:57 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:26:01 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:26:09 [INFO] : Data export to Excel completed.
+2026-02-19 11:26:09 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:26:14 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:26:18 [INFO] : Browser closed.
+2026-02-19 11:26:33 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:26:54 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:27:01 [INFO] : Browser closed.
+2026-02-19 11:27:08 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:27:08 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:27:14 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:27:16 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:27:17 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:27:17 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:27:17 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:27:18 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:27:21 [INFO] : Browser closed.
+2026-02-19 11:27:24 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:27:38 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:27:38 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:27:38 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:27:41 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:27:49 [INFO] : Data export to Excel completed.
+2026-02-19 11:27:49 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:27:55 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:27:59 [INFO] : Browser closed.
+2026-02-19 11:31:12 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:31:36 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:31:41 [INFO] : Browser closed.
+2026-02-19 11:31:48 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:31:48 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:31:52 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:31:53 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:31:53 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:31:54 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:31:54 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:31:54 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:31:57 [INFO] : Browser closed.
+2026-02-19 11:32:02 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:32:15 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:32:15 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:32:36 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:32:39 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:32:47 [INFO] : Data export to Excel completed.
+2026-02-19 11:32:47 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:32:54 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:32:58 [INFO] : Browser closed.
+2026-02-19 11:35:31 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:35:54 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:35:58 [INFO] : Browser closed.
+2026-02-19 11:36:04 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:36:04 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:36:09 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:36:10 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:36:10 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:36:10 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:36:10 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:36:11 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:36:15 [INFO] : Browser closed.
+2026-02-19 11:36:22 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:36:38 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:36:38 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:37:00 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:37:02 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:37:10 [INFO] : Data export to Excel completed.
+2026-02-19 11:37:10 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:37:17 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:37:20 [INFO] : Browser closed.
+2026-02-19 11:38:49 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:39:13 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:39:19 [INFO] : Browser closed.
+2026-02-19 11:39:27 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:39:27 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:39:27 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:39:31 [INFO] : Browser closed.
+2026-02-19 11:39:36 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:39:36 [INFO] : Scenario FAILED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:39:39 [INFO] : Browser closed.
+2026-02-19 11:43:17 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:43:53 [INFO] : Scenario FAILED: Capture Google login error message
+2026-02-19 11:43:59 [INFO] : Browser closed.
+2026-02-19 11:44:03 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:44:07 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:44:12 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:44:14 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:44:14 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:44:14 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:44:15 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:44:15 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:44:19 [INFO] : Browser closed.
+2026-02-19 11:44:25 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:44:25 [INFO] : Scenario FAILED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:44:29 [INFO] : Browser closed.
+2026-02-19 11:53:01 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 11:53:41 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 11:53:46 [INFO] : Browser closed.
+2026-02-19 11:53:53 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:53:53 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 11:53:58 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 11:54:00 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 11:54:01 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 11:54:01 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 11:54:02 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 11:54:02 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 11:54:06 [INFO] : Browser closed.
+2026-02-19 11:54:11 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 11:54:25 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 11:54:25 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 11:54:46 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 11:54:49 [INFO] : Starting to scroll and load car listings.
+2026-02-19 11:54:57 [INFO] : Data export to Excel completed.
+2026-02-19 11:54:57 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 11:55:02 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 11:55:08 [INFO] : Browser closed.
+2026-02-19 12:08:16 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 12:08:43 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 12:08:48 [INFO] : Browser closed.
+2026-02-19 12:08:54 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 12:09:02 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 12:09:07 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 12:09:10 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 12:09:11 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 12:09:11 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 12:09:12 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 12:09:12 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 12:09:19 [INFO] : Browser closed.
+2026-02-19 12:09:26 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 12:09:41 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 12:09:41 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 12:10:02 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 12:10:05 [INFO] : Starting to scroll and load car listings.
+2026-02-19 12:10:13 [INFO] : Data export to Excel completed.
+2026-02-19 12:10:13 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 12:10:27 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 12:10:35 [INFO] : Browser closed.
+2026-02-19 12:16:06 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 12:16:33 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 12:16:39 [INFO] : Browser closed.
+2026-02-19 12:16:49 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 12:16:49 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 12:16:54 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 12:16:56 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 12:16:57 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 12:16:57 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 12:16:58 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 12:16:58 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 12:17:04 [INFO] : Browser closed.
+2026-02-19 12:17:16 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 12:17:30 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 12:17:30 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 12:17:51 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 12:17:53 [INFO] : Starting to scroll and load car listings.
+2026-02-19 12:18:01 [INFO] : Data export to Excel completed.
+2026-02-19 12:18:01 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 12:18:15 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 12:18:21 [INFO] : Browser closed.
+2026-02-19 14:32:17 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 14:32:57 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 14:33:02 [INFO] : Browser closed.
+2026-02-19 14:33:09 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 14:33:09 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 14:33:20 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 14:33:25 [INFO] : Browser closed.
+2026-02-19 14:33:32 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 14:33:45 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 14:33:45 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 14:33:45 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 14:33:47 [INFO] : Starting to scroll and load car listings.
+2026-02-19 14:33:55 [INFO] : Data export to Excel completed.
+2026-02-19 14:33:55 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 14:34:09 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 14:34:15 [INFO] : Browser closed.
+2026-02-19 14:34:37 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 14:35:03 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 14:35:08 [INFO] : Browser closed.
+2026-02-19 14:35:14 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 14:35:14 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 14:35:19 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 14:35:23 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 14:35:23 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 14:35:24 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 14:35:25 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 14:35:25 [INFO] : Scenario PASSED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 14:35:30 [INFO] : Browser closed.
+2026-02-19 14:35:37 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 14:35:50 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 14:35:50 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 14:36:11 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 14:36:14 [INFO] : Starting to scroll and load car listings.
+2026-02-19 14:36:23 [INFO] : Data export to Excel completed.
+2026-02-19 14:36:23 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 14:36:36 [INFO] : Scenario PASSED: Retrieve and display popular used car models in Chennai
+2026-02-19 14:36:43 [INFO] : Browser closed.
+2026-02-19 15:16:03 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 15:16:33 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 15:16:39 [INFO] : Browser closed.
+2026-02-19 15:16:39 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 15:16:39 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 15:16:39 [INFO] : Browser closed.
+2026-02-19 15:16:39 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 15:16:39 [INFO] : Scenario FAILED: Retrieve and display popular used car models in Chennai
+2026-02-19 15:16:39 [INFO] : Browser closed.
+2026-02-19 15:31:12 [INFO] : Starting Scenario: Capture Google login error message
+2026-02-19 15:31:45 [INFO] : Scenario PASSED: Capture Google login error message
+2026-02-19 15:31:52 [INFO] : Browser closed.
+2026-02-19 15:31:52 [INFO] : Starting Scenario: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 15:31:52 [INFO] : Scenario FAILED: Retrieve Honda bikes under 5 Lakhs and check Trending section
+2026-02-19 15:31:52 [INFO] : Browser closed.
+2026-02-19 15:31:52 [INFO] : Starting Scenario: Retrieve and display popular used car models in Chennai
+2026-02-19 15:31:52 [INFO] : Scenario FAILED: Retrieve and display popular used car models in Chennai
+2026-02-19 15:31:52 [INFO] : Browser closed.
+2026-02-19 15:37:59 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:38:04 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:38:05 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:38:06 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:38:06 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:38:06 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:38:44 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:38:44 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:38:44 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:38:45 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:38:53 [INFO] : Data export to Excel completed.
+2026-02-19 15:38:53 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:42:49 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:42:53 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:42:55 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:42:55 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:42:55 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:42:55 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:43:15 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:43:15 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:43:36 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:43:37 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:43:45 [INFO] : Data export to Excel completed.
+2026-02-19 15:43:45 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:44:37 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:44:43 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:44:45 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:44:45 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:44:45 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:44:45 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:45:08 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:45:08 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:45:29 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:45:31 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:45:39 [INFO] : Data export to Excel completed.
+2026-02-19 15:45:39 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:46:26 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:46:31 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:46:32 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:46:32 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:46:33 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:46:33 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:46:58 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:46:58 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:46:58 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:47:00 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:47:08 [INFO] : Data export to Excel completed.
+2026-02-19 15:47:08 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:49:07 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:49:12 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:49:13 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:49:13 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:49:13 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:49:14 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:49:35 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:49:35 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:49:56 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:49:58 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:50:06 [INFO] : Data export to Excel completed.
+2026-02-19 15:50:06 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:50:55 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:51:01 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:51:02 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:51:03 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:51:03 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:51:03 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:51:26 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:51:26 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:51:47 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:51:49 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:51:57 [INFO] : Data export to Excel completed.
+2026-02-19 15:51:57 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 15:52:52 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 15:52:58 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 15:53:00 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 15:53:00 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 15:53:00 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 15:53:00 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 15:53:23 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 15:53:23 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 15:53:24 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 15:53:26 [INFO] : Starting to scroll and load car listings.
+2026-02-19 15:53:34 [INFO] : Data export to Excel completed.
+2026-02-19 15:53:34 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:04:43 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:04:48 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:04:49 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:04:49 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:04:49 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:04:50 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:05:16 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:05:16 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:05:37 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:05:38 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:05:46 [INFO] : Data export to Excel completed.
+2026-02-19 16:05:46 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:07:33 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:07:38 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:07:40 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:07:40 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:07:41 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:07:41 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:08:13 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:08:13 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:08:34 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:08:36 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:08:44 [INFO] : Data export to Excel completed.
+2026-02-19 16:08:44 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:16:04 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:16:08 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:16:10 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:16:10 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:16:10 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:16:10 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:16:34 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:16:34 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:16:55 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:16:57 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:17:05 [INFO] : Data export to Excel completed.
+2026-02-19 16:17:05 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:17:55 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:17:59 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:18:00 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:18:01 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:18:01 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:18:01 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:18:25 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:18:25 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:18:25 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:18:27 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:18:35 [INFO] : Data export to Excel completed.
+2026-02-19 16:18:35 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:30:42 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:30:47 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:30:48 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:30:48 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:30:48 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:30:48 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:31:13 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:31:13 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:31:33 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:31:35 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:31:43 [INFO] : Data export to Excel completed.
+2026-02-19 16:31:43 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:32:32 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:32:36 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:32:38 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:32:38 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:32:38 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:32:38 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:33:02 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:33:02 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:33:03 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:33:04 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:33:12 [INFO] : Data export to Excel completed.
+2026-02-19 16:33:12 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:37:35 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:37:39 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:37:40 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:37:40 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:37:41 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:37:41 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:38:05 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:38:05 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:38:26 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:38:27 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:38:35 [INFO] : Data export to Excel completed.
+2026-02-19 16:38:35 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 16:39:23 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 16:39:28 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 16:39:29 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 16:39:29 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 16:39:30 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 16:39:30 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 16:39:53 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 16:39:53 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 16:39:53 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 16:39:54 [INFO] : Starting to scroll and load car listings.
+2026-02-19 16:40:02 [INFO] : Data export to Excel completed.
+2026-02-19 16:40:02 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-19 17:27:53 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-19 17:27:57 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-19 17:27:59 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-19 17:27:59 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-19 17:28:00 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-19 17:28:01 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-19 17:28:21 [INFO] : Filtering used cars by city: Chennai
+2026-02-19 17:28:21 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-19 17:28:21 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-19 17:28:22 [INFO] : Starting to scroll and load car listings.
+2026-02-19 17:28:30 [INFO] : Data export to Excel completed.
+2026-02-19 17:28:30 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:14:23 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:14:28 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:14:30 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:14:31 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:14:31 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:14:31 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:14:31 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:14:31 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:14:56 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:14:56 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:14:56 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:14:59 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:15:07 [INFO] : Data export to Excel completed.
+2026-02-24 21:15:07 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:16:28 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:16:32 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:16:33 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:16:33 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:16:34 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:16:34 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:16:34 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:16:34 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:16:58 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:16:58 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:17:19 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:17:20 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:17:28 [INFO] : Data export to Excel completed.
+2026-02-24 21:17:28 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:18:22 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:18:27 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:18:29 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:18:29 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:18:29 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:18:29 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:18:30 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:18:30 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:18:55 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:18:55 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:18:55 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:18:56 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:19:04 [INFO] : Data export to Excel completed.
+2026-02-24 21:19:04 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:26:03 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:26:07 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:26:08 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:26:09 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:26:09 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:26:09 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:26:09 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:26:10 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:26:33 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:26:33 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:26:33 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:26:34 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:26:42 [INFO] : Data export to Excel completed.
+2026-02-24 21:26:43 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:27:54 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:27:59 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:28:00 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:28:01 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:28:01 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:28:01 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:28:01 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:28:01 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:28:25 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:28:25 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:28:26 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:28:27 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:28:35 [INFO] : Data export to Excel completed.
+2026-02-24 21:28:35 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:29:26 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:29:31 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:29:32 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:29:32 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:29:33 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:29:33 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:29:33 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:29:33 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:29:56 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:29:56 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:29:56 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:29:58 [INFO] : Starting to scroll and load car listings.
+2026-02-24 21:30:06 [INFO] : Data export to Excel completed.
+2026-02-24 21:30:06 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 21:41:41 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:41:46 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:45:02 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 21:45:06 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 21:45:07 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 21:45:08 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 21:45:08 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 21:45:08 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 21:45:08 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 21:45:08 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 21:45:29 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 21:45:29 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 21:45:30 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 21:45:39 [INFO] : Data export to Excel completed.
+2026-02-24 21:45:39 [INFO] : Found 48 cars. Writing data to Excel...
+2026-02-24 23:45:08 [INFO] : Hovering over 'New Bikes' menu.
+2026-02-24 23:45:12 [INFO] : Extracting bikes priced below 4 Lakhs.
+2026-02-24 23:45:13 [INFO] : Added bike to list: 2026 Bajaj Pulsar (Price: 95000)
+2026-02-24 23:45:13 [INFO] : Added bike to list: Bajaj Platina 125 (Price: 80000)
+2026-02-24 23:45:13 [INFO] : Added bike to list: Bajaj Pulsar NS150 (Price: 122000)
+2026-02-24 23:45:14 [INFO] : Added bike to list: Bajaj Adventure (Price: 200000)
+2026-02-24 23:45:14 [INFO] : Added bike to list: Bajaj Avenger 400 (Price: 220000)
+2026-02-24 23:45:14 [INFO] : Added bike to list: Bajaj Pulsar RS400 (Price: 0)
+2026-02-24 23:45:37 [INFO] : Filtering used cars by city: Chennai
+2026-02-24 23:45:37 [INFO] : Successfully selected Chennai from dropdown.
+2026-02-24 23:45:37 [INFO] : UI filter failed. Forcing navigation to Chennai URL.
+2026-02-24 23:45:40 [INFO] : Starting to scroll and load car listings.
+2026-02-24 23:45:48 [INFO] : Data export to Excel completed.

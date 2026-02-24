@@ -1,0 +1,1129 @@
+2026-02-19 10:32:55 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:01:27 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:01:38 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:02:20 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:02:20 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:02:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:02:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:02:29 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:02:29 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:02:29 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:02:29 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:02:29 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:02:42 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:05:55 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:06:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:06:02 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:06:03 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:06:03 [main] INFO  stepDefinitions.LoginSteps - Step: Entering invalid email: invalid_user_123@gmail.com
+2026-02-19 11:06:19 [main] INFO  stepDefinitions.LoginSteps - Captured Error Result: Error not found.
+2026-02-19 11:06:19 [main] INFO  stepDefinitions.LoginSteps - ASSERTION PASSED: Error message successfully captured.
+2026-02-19 11:06:30 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:06:31 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:06:34 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:06:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:06:39 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:06:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:06:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:06:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:06:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:06:51 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:06:51 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:07:29 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:07:42 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 11:12:21 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:12:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:12:28 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:12:28 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:12:29 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:12:29 [main] INFO  PageObjects.LoginPage - Selecting Google Login option.
+2026-02-19 11:12:30 [main] INFO  stepDefinitions.LoginSteps - Step: Entering invalid email: invalid_user_123@gmail.com
+2026-02-19 11:12:30 [main] INFO  PageObjects.LoginPage - Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 11:12:50 [main] ERROR PageObjects.LoginPage - Login process failed: Expected condition failed: waiting for number of open windows to be 2 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59575}, goog:processID: 1008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59575/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4010e0d09089185a3197cc300f97ef3
+2026-02-19 11:12:50 [main] INFO  PageObjects.LoginPage - Back to main window.
+2026-02-19 11:12:50 [main] INFO  stepDefinitions.LoginSteps - Captured Error Result: Failure: Expected condition failed: waiting for number of open windows to be 2 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59575}, goog:processID: 1008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59575/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4010e0d09089185a3197cc300f97ef3
+2026-02-19 11:12:50 [main] INFO  stepDefinitions.LoginSteps - ASSERTION PASSED: Error message successfully captured.
+2026-02-19 11:13:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:13:11 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:24:37 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:24:47 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:24:47 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:24:47 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:24:48 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:24:48 [main] INFO  PageObjects.LoginPage - Selecting Google Login option.
+2026-02-19 11:24:48 [main] INFO  stepDefinitions.LoginSteps - Step: Transitioning to Google Popup to enter email: invalid_user_123@gmail.com
+2026-02-19 11:24:48 [main] INFO  PageObjects.LoginPage - Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 11:24:51 [main] INFO  PageObjects.LoginPage - Switched to Google Login popup: Sign in - Google Accounts
+2026-02-19 11:24:51 [main] INFO  PageObjects.LoginPage - Email submitted.
+2026-02-19 11:25:12 [main] ERROR PageObjects.LoginPage - Login process failed: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62757}, goog:processID: 30176, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62757/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 294a1d77e2ec6394fa4bdcb3b4021c1c
+2026-02-19 11:25:12 [main] INFO  PageObjects.LoginPage - Popup closed.
+2026-02-19 11:25:12 [main] INFO  PageObjects.LoginPage - Back to main window.
+2026-02-19 11:25:12 [main] INFO  stepDefinitions.LoginSteps - Captured Error Result from UI: Failure: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62757}, goog:processID: 30176, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62757/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 294a1d77e2ec6394fa4bdcb3b4021c1c
+2026-02-19 11:25:12 [main] ERROR stepDefinitions.LoginSteps - ASSERTION FAILED: The expected error message was not captured. Result: Failure: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62757}, goog:processID: 30176, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62757/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 294a1d77e2ec6394fa4bdcb3b4021c1c
+2026-02-19 11:25:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:25:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:25:43 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:25:43 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:25:58 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:26:01 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:26:14 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 11:26:27 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:26:33 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:26:33 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:26:33 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:26:33 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:26:33 [main] INFO  PageObjects.LoginPage - Selecting Google Login option.
+2026-02-19 11:26:34 [main] INFO  stepDefinitions.LoginSteps - Step: Transitioning to Google Popup to enter email: invalid_user_123@gmail.com
+2026-02-19 11:26:34 [main] INFO  PageObjects.LoginPage - Attempting to enter invalid email: invalid_user_123@gmail.com
+2026-02-19 11:26:54 [main] ERROR PageObjects.LoginPage - Login process failed: Expected condition failed: waiting for number of open windows to be 2 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55277}, goog:processID: 12904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55277/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae140814472a02eb38ed0a6434fd05b0
+2026-02-19 11:26:54 [main] INFO  PageObjects.LoginPage - Back to main window.
+2026-02-19 11:26:54 [main] INFO  stepDefinitions.LoginSteps - Captured Error Result from UI: Failure: Expected condition failed: waiting for number of open windows to be 2 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55277}, goog:processID: 12904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55277/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae140814472a02eb38ed0a6434fd05b0
+2026-02-19 11:26:54 [main] ERROR stepDefinitions.LoginSteps - ASSERTION FAILED: The expected error message was not captured. Result: Failure: Expected condition failed: waiting for number of open windows to be 2 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55277}, goog:processID: 12904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55277/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ae140814472a02eb38ed0a6434fd05b0
+2026-02-19 11:27:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:27:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:27:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:27:14 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:27:18 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:27:18 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:27:18 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:27:18 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:27:18 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:27:24 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:27:24 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:27:41 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:27:55 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 11:31:01 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:31:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:31:12 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:31:12 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:31:13 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:31:13 [main] INFO  PageObjects.LoginPage - Selecting Google Login option using JavaScript.
+2026-02-19 11:31:13 [main] INFO  stepDefinitions.LoginSteps - Step: Transitioning to Google Popup to enter email: invalid_user_123@gmail.com
+2026-02-19 11:31:15 [main] INFO  PageObjects.LoginPage - Waiting for Google popup window to appear...
+2026-02-19 11:31:15 [main] INFO  PageObjects.LoginPage - Switched to Google Login popup: Sign in - Google Accounts
+2026-02-19 11:31:15 [main] INFO  PageObjects.LoginPage - Email submitted.
+2026-02-19 11:31:36 [main] ERROR PageObjects.LoginPage - Login process failed: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55325}, goog:processID: 1516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55325/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e11dc846c41dc8876a7921aa02c9b472
+2026-02-19 11:31:36 [main] INFO  stepDefinitions.LoginSteps - Captured Error Result from UI: Failure: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55325}, goog:processID: 1516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55325/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e11dc846c41dc8876a7921aa02c9b472
+2026-02-19 11:31:36 [main] ERROR stepDefinitions.LoginSteps - ASSERTION FAILED: The expected error message was not captured. Result: Failure: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55325}, goog:processID: 1516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55325/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e11dc846c41dc8876a7921aa02c9b472
+2026-02-19 11:31:48 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:31:48 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:31:50 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:31:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:31:54 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:31:54 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:31:54 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:31:54 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:31:54 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:32:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:32:02 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:32:38 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:32:39 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:32:54 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 11:34:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:35:24 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:35:31 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:35:31 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:35:31 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:35:31 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:35:31 [main] INFO  PageObjects.LoginPage - Selecting Google Login option using JavaScript.
+2026-02-19 11:35:31 [main] INFO  PageObjects.LoginPage - Waiting for Google popup window...
+2026-02-19 11:35:33 [main] INFO  PageObjects.LoginPage - Switched to window: Sign in - Google Accounts
+2026-02-19 11:35:33 [main] INFO  PageObjects.LoginPage - Locating email field in popup.
+2026-02-19 11:35:33 [main] INFO  PageObjects.LoginPage - Invalid email sent to Google.
+2026-02-19 11:35:54 [main] ERROR PageObjects.LoginPage - Failed to capture error: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //div[@class='EkBv9d'] | //*[contains(text(),'Could not find your Google Account')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54286}, goog:processID: 11912, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54286/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 16e125fa974c51af1bd8622f23e93a78
+2026-02-19 11:35:54 [main] INFO  PageObjects.LoginPage - Returned focus to ZigWheels main window.
+2026-02-19 11:35:54 [main] INFO  stepDefinitions.LoginSteps - Final Error Message: Failure: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //div[@class='EkBv9d'] | //*[contains(text(),'Could not find your Google Account')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54286}, goog:processID: 11912, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54286/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 16e125fa974c51af1bd8622f23e93a78
+2026-02-19 11:36:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:36:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:36:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:36:09 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:36:11 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:36:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:36:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:36:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:36:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:36:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:36:22 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:37:02 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:37:17 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 11:38:40 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:38:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:38:49 [main] INFO  stepDefinitions.LoginSteps - Step: User is clicking the login icon on the homepage.
+2026-02-19 11:38:49 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:38:50 [main] INFO  stepDefinitions.LoginSteps - Step: User selected the 'Login with Google' option.
+2026-02-19 11:38:50 [main] INFO  PageObjects.LoginPage - Selecting Google Login option using JavaScript.
+2026-02-19 11:38:52 [main] INFO  PageObjects.LoginPage - Invalid email entered: invalid_user_123@gmail.com
+2026-02-19 11:39:13 [main] ERROR PageObjects.LoginPage - Test encountered an issue: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53762}, goog:processID: 27816, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53762/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c2bc8e5806f5323e3f22774a83fe41c2
+2026-02-19 11:39:13 [main] ERROR stepDefinitions.LoginSteps - The test could not reach the error message state.
+2026-02-19 11:39:27 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:39:27 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:39:36 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:43:09 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:43:17 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:43:17 [main] INFO  PageObjects.LoginPage - Clicking on the Login Icon.
+2026-02-19 11:43:18 [main] INFO  PageObjects.LoginPage - Selecting Google Login option.
+2026-02-19 11:43:18 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 11:43:21 [main] INFO  PageObjects.LoginPage - Waiting for Google popup window...
+2026-02-19 11:43:21 [main] INFO  PageObjects.LoginPage - Switched to popup: Sign in - Google Accounts
+2026-02-19 11:43:22 [main] INFO  PageObjects.LoginPage - Invalid email entered.
+2026-02-19 11:43:53 [main] ERROR PageObjects.LoginPage - Test process failed: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'o699twce')] | //*[contains(text(),'Could not find your Google Account')] | //*[contains(text(),'Enter a valid email')] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2461962\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65460}, goog:processID: 12468, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65460/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cf7fc6f7c2455836711faa400aeb8999
+2026-02-19 11:43:53 [main] ERROR stepDefinitions.LoginSteps - The error message could not be captured. Check for popup blockers or network lag.
+2026-02-19 11:44:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:44:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:44:10 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:44:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:44:15 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:44:15 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:44:15 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:44:15 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:44:15 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:44:25 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:52:54 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 11:53:01 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:53:02 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 11:53:41 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 11:53:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:53:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 11:53:56 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 11:53:58 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 11:54:02 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 11:54:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 11:54:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 11:54:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 11:54:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 11:54:11 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 11:54:11 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 11:54:48 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 11:54:49 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 11:55:02 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 12:08:03 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 12:08:16 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:08:17 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 12:08:43 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 12:08:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:09:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 12:09:05 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 12:09:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 12:09:12 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 12:09:12 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 12:09:12 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 12:09:12 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 12:09:12 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 12:09:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:09:26 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 12:10:04 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 12:10:05 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 12:10:27 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 12:15:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 12:16:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:16:08 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 12:16:33 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 12:16:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:16:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 12:16:51 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 12:16:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 12:16:58 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 12:16:58 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 12:16:58 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 12:16:58 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 12:16:58 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 12:17:16 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 12:17:16 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 12:17:52 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 12:17:53 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 12:18:15 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 14:32:09 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 14:32:17 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:32:18 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 14:32:57 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 14:33:09 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:33:09 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 14:33:32 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:33:32 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 14:33:47 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 14:34:09 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 14:34:26 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\2461962\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+2026-02-19 14:34:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:34:39 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 14:35:03 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 14:35:14 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:35:14 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 14:35:17 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 14:35:19 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 14:35:25 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 14:35:25 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 14:35:25 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 14:35:25 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 14:35:25 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 14:35:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 14:35:37 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 14:36:13 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 14:36:14 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 14:36:36 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:16:06 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:16:08 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:16:33 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 15:16:39 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:16:39 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:31:15 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:31:21 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:31:45 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 15:31:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:31:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:37:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:37:29 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:37:51 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 15:37:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:37:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:38:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:38:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:38:06 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:38:06 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:38:06 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:38:06 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:38:06 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:38:16 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:38:16 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:38:45 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:38:59 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:42:17 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:42:18 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:42:40 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:42:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:42:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:42:51 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:42:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:42:55 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:42:55 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:42:55 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:42:55 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:42:55 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:43:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:43:02 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:43:36 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:43:37 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:43:50 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:44:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:44:04 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:44:27 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:44:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:44:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:44:39 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:44:43 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:44:46 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:44:46 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:44:46 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:44:46 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:44:46 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:44:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:44:54 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:45:30 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:45:42 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:45:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:45:56 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:46:19 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:46:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:46:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:46:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:46:31 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:46:33 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:46:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:46:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:46:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:46:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:46:45 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:46:45 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:46:59 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:47:00 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:47:14 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:48:34 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:48:35 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:48:59 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:49:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:49:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:49:09 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:49:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:49:14 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:49:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:49:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:49:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:49:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:49:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:49:23 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:49:57 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:49:58 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:50:12 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:50:24 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:50:25 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:50:48 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:50:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:50:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:50:57 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:51:01 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:51:03 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:51:03 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:51:03 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:51:03 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:51:03 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:51:13 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:51:13 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:51:48 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:51:49 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:52:03 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:52:19 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:52:20 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 15:52:43 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 15:52:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:52:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 15:52:56 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 15:52:58 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 15:53:01 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 15:53:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 15:53:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 15:53:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 15:53:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 15:53:10 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:53:10 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 15:53:25 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 15:53:26 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 15:53:37 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 15:59:46 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:59:51 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 15:59:56 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:16 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:20 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:41 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:46 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:00:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:01:05 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:04:41 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:04:43 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:04:46 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:04:48 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:04:50 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:04:50 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:04:50 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:04:50 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:04:50 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:05:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:05:03 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:05:38 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:05:52 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:06:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:06:54 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:07:18 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 16:07:33 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:07:33 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:07:36 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:07:38 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:07:41 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:07:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:07:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:07:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:07:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:07:51 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:07:51 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:08:35 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:08:36 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:08:50 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:15:24 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:15:24 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:15:55 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:16:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:16:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:16:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:16:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:16:11 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:16:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:16:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:16:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:16:11 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:16:21 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:16:21 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:16:56 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:16:57 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:17:11 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:17:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:17:23 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:17:46 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:17:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:17:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:17:57 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:17:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:18:01 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:18:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:18:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:18:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:18:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:18:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:18:12 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:18:26 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:18:27 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:18:40 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:30:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:30:09 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:30:32 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:30:42 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:30:42 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:30:44 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:30:47 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:30:49 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:30:49 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:30:49 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:30:49 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:30:49 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:30:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:30:59 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:31:34 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:31:35 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:31:48 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:32:00 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:32:00 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:32:23 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:32:32 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:32:32 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:32:34 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:32:36 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:32:39 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:32:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:32:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:32:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:32:39 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:32:50 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:32:50 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:33:04 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:33:18 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:37:01 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:37:02 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:37:24 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:37:35 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:37:35 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:37:37 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:37:39 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:37:41 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:37:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:37:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:37:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:37:41 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:37:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:37:52 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:38:27 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:38:40 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 16:38:52 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:38:52 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 16:39:15 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-19 16:39:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:39:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 16:39:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 16:39:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 16:39:30 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 16:39:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 16:39:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 16:39:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 16:39:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 16:39:40 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 16:39:40 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 16:39:54 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 16:40:08 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-19 17:27:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 17:27:02 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-19 17:27:42 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-19 17:27:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 17:27:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-19 17:27:55 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-19 17:27:57 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-19 17:28:01 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 4 bikes.
+2026-02-19 17:28:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-19 17:28:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-19 17:28:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-19 17:28:01 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-19 17:28:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-19 17:28:07 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-19 17:28:22 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-19 17:28:36 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:13:48 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:13:49 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:14:14 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-24 21:14:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:14:23 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:14:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:14:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:14:32 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:14:42 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:14:42 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:14:58 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:14:59 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:15:13 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:15:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:15:54 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:16:18 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-24 21:16:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:16:28 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:16:30 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:16:32 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:16:35 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:16:45 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:16:45 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:17:20 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:17:34 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:17:49 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:17:50 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:18:14 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-24 21:18:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:18:22 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:18:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:18:27 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:18:30 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:18:42 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:18:42 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:18:56 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:19:09 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:25:30 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:25:30 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:25:53 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-24 21:26:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:26:03 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:26:05 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:26:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:26:10 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:26:20 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:26:20 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:26:34 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:26:48 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:27:21 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:27:22 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:27:44 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-24 21:27:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:27:54 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:27:57 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:27:59 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:28:02 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:28:11 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:28:11 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:28:27 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:28:41 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:28:53 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:28:54 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:29:17 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldn’t sign you in
+2026-02-24 21:29:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:29:26 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:29:29 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:29:31 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:29:33 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:29:43 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:29:43 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:29:57 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:29:58 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:30:11 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 21:41:07 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:41:08 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:41:31 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-24 21:41:41 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:41:41 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:41:44 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:41:46 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:44:27 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:44:28 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 21:44:51 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-24 21:45:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:45:02 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 21:45:04 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 21:45:06 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 21:45:09 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 21:45:16 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 21:45:16 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 21:45:31 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 21:45:45 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
+2026-02-24 23:44:33 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 23:44:34 [main] INFO  stepDefinitions.LoginSteps - Step: Attempting to capture error for email: invalid_user_123@gmail.com
+2026-02-24 23:44:57 [main] INFO  stepDefinitions.LoginSteps - Test Passed! Captured: Automation detected or Error not found. Page Title: Couldnâ€™t sign you in
+2026-02-24 23:45:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 23:45:08 [main] INFO  stepDefinitions.stepdefinitions - Step: Hovering over New Bikes and selecting Upcoming Bikes
+2026-02-24 23:45:09 [main] INFO  stepDefinitions.stepdefinitions - Step: Selecting Bajaj brand from the upcoming bikes section.
+2026-02-24 23:45:12 [main] INFO  stepDefinitions.stepdefinitions - Step: Extracting bikes under the price limit: 400000
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Successfully found 6 bikes.
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: 2026 Bajaj Pulsar | Price: 95000 | Expected Launch : Feb 2026
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Platina 125 | Price: 80000 | Expected Launch : Jun 2026
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar NS150 | Price: 122000 | Expected Launch : Jun 2026
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Adventure | Price: 200000 | Expected Launch : Jun 2027
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Avenger 400 | Price: 220000 | Expected Launch : Unrevealed
+2026-02-24 23:45:14 [main] INFO  stepDefinitions.stepdefinitions - Bike Data: Name: Bajaj Pulsar RS400 | Price: 0 | Expected Launch : Unrevealed
+2026-02-24 23:45:24 [main] INFO  stepDefinitions.stepdefinitions - Step: Verifying if user is on ZigWheels home page.
+2026-02-24 23:45:24 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Navigating to Used Cars and filtering by Chennai.
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Fetching the list of popular car models.
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Successfully retrieved 8 popular models.
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti 800
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Maruti Swift
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai I10
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Hyundai Santro Xing
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Honda City
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Innova
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Toyota Fortuner
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Model Found: Mahindra XUV500
+2026-02-24 23:45:40 [main] INFO  stepDefinitions.UsedCarsSteps - Step: Scrolling and capturing car names and prices.
+2026-02-24 23:45:53 [main] INFO  stepDefinitions.UsedCarsSteps - Capture process finished.
